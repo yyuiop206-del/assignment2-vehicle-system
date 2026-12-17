@@ -56,3 +56,5 @@ Method overriding allowed each subclass to customize behavior while preserving a
    * В папке `src/` лежат ровно 6 файлов (после твоего пуша из IntelliJ IDEA).
    * В `README.md` отображается весь текст и подгрузился скриншот `output.png`.
 4. Скопируй ссылку `[https://github.com/yyuiop206-del/assignment2-vehicle-system](https://github.com/yyuiop206-del/assignment2-vehicle-system)` и прикрепи её в **Assignment 2** на Moodle.
+## D. Screenshots
+![Program Output](docs/screenshots/output.png)
